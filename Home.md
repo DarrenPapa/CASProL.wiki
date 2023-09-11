@@ -72,8 +72,8 @@ dstr  - Directory strings e.g. <test> is <curdir/text>
 *     - All of them (you might see :* in the parameters that means all types)
 
 == [ Hello World Code! ] ==
-`include "std.pc" ;; wee little comment right here!`
-`out "Hello world!"`
+include "std.pc" ;; wee little comment right here!
+out "Hello world!"
 
 == [ keywords ] ==
 import  - Import a pc file
